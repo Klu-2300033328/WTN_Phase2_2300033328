@@ -1,0 +1,213 @@
+[
+ {
+  "title": "Atomic Habits",
+  "subtitle": "Tiny Changes, Remarkable Results",
+  "author": "James Clear",
+  "category": "Self Help",
+  "year": 2018,
+  "language": "English",
+  "rating": 4.7,
+  "reviews": "125,000+ Reviews",
+  "shortReviews": "125k",
+  "price": 399,
+  "mrp": 599,
+  "badge": "Best Seller",
+  "copies": 6,
+  "isbn": "978-0735211292",
+  "cover": "/images/atomic-dark.jpg",
+  "gallery": [
+   "/images/atomic-dark.jpg",
+   "/images/hero-books.jpg",
+   "/images/login-books.jpg",
+   "/images/cover-deep-work.jpg"
+  ],
+  "seller": "BookNest Official",
+  "tags": [
+   "popular",
+   "deal"
+  ],
+  "description": "Atomic Habits by James Clear is a life-changing guide to building better habits, breaking bad ones, and creating lasting change. With simple, practical strategies, this book helps you improve by 1% every day."
+ },
+ {
+  "title": "Deep Work",
+  "subtitle": "Rules for Focused Success in a Distracted World",
+  "author": "Cal Newport",
+  "category": "Self Help",
+  "year": 2016,
+  "language": "English",
+  "rating": 4.5,
+  "reviews": "87,000+ Reviews",
+  "shortReviews": "87k",
+  "price": 349,
+  "mrp": 499,
+  "badge": "Top Rated",
+  "copies": 4,
+  "isbn": "978-1455586691",
+  "cover": "/images/cover-deep-work.jpg",
+  "gallery": [
+   "/images/cover-deep-work.jpg",
+   "/images/hero-books.jpg",
+   "/images/login-books.jpg"
+  ],
+  "seller": "Horizon Books",
+  "tags": [
+   "popular",
+   "deal"
+  ],
+  "description": "Deep work is the ability to focus without distraction on a cognitively demanding task. Cal Newport shows how mastering this skill makes you thrive in an increasingly noisy economy."
+ },
+ {
+  "title": "The 7 Habits of Highly Effective People",
+  "subtitle": "Powerful Lessons in Personal Change",
+  "author": "Stephen R. Covey",
+  "category": "Self Help",
+  "year": 1989,
+  "language": "English",
+  "rating": 4.6,
+  "reviews": "72,000+ Reviews",
+  "shortReviews": "72k",
+  "price": 299,
+  "mrp": 399,
+  "badge": "Classic",
+  "copies": 5,
+  "isbn": "978-1982137274",
+  "cover": "",
+  "theme": "navy-gold",
+  "gallery": [
+   "/images/hero-books.jpg",
+   "/images/login-books.jpg"
+  ],
+  "seller": "Evergreen Rare Books",
+  "tags": [
+   "rare",
+   "deal"
+  ],
+  "description": "One of the most inspiring and impactful leadership books ever written, presenting a principle-centered approach for solving both personal and professional problems."
+ },
+ {
+  "title": "Dopamine Nation",
+  "subtitle": "Finding Balance in the Age of Indulgence",
+  "author": "Dr. Anna Lembke",
+  "category": "Psychology",
+  "year": 2021,
+  "language": "English",
+  "rating": 4.4,
+  "reviews": "62,000+ Reviews",
+  "shortReviews": "62k",
+  "price": 329,
+  "mrp": 499,
+  "badge": "Trending",
+  "copies": 3,
+  "isbn": "978-1524746728",
+  "cover": "/images/cover-dopamine-nation.jpg",
+  "gallery": [
+   "/images/cover-dopamine-nation.jpg",
+   "/images/hero-books.jpg",
+   "/images/login-books.jpg"
+  ],
+  "seller": "Mindful Reads Co.",
+  "tags": [
+   "popular",
+   "deal"
+  ],
+  "description": "Psychiatrist Dr. Anna Lembke explores the exciting new scientific discoveries that explain why the relentless pursuit of pleasure leads to pain — and what to do about it."
+ },
+ {
+  "title": "Thinking, Fast and Slow",
+  "subtitle": "The Psychology of Judgment and Decision-Making",
+  "author": "Daniel Kahneman",
+  "category": "Psychology",
+  "year": 2011,
+  "language": "English",
+  "rating": 4.6,
+  "reviews": "95,000+ Reviews",
+  "shortReviews": "95k",
+  "price": 399,
+  "mrp": 599,
+  "badge": "Award Winner",
+  "copies": 4,
+  "isbn": "978-0374533557",
+  "cover": "/images/cover-thinking-fast-slow.jpg",
+  "gallery": [
+   "/images/cover-thinking-fast-slow.jpg",
+   "/images/hero-books.jpg",
+   "/images/login-books.jpg"
+  ],
+  "seller": "Beacon Books",
+  "tags": [
+   "rare",
+   "deal"
+  ],
+  "description": "Nobel laureate Daniel Kahneman takes us on a groundbreaking tour of the mind and explains the two systems that drive the way we think."
+ },
+ {
+  "title": "Clean Code",
+  "subtitle": "A Handbook of Agile Software Craftsmanship",
+  "author": "Robert C. Martin",
+  "category": "Programming",
+  "year": 2008,
+  "language": "English",
+  "rating": 4.6,
+  "reviews": "48,000+ Reviews",
+  "shortReviews": "48k",
+  "price": 549,
+  "mrp": 799,
+  "badge": "Must Read",
+  "copies": 3,
+  "isbn": "978-0132350884",
+  "cover": "",
+  "gallery": [],
+  "seller": "TechShelf India",
+  "tags": [
+   "popular"
+  ],
+  "description": "Even bad code can function. But if code is not clean, it can bring a development organization to its knees. Learn the timeless principles of writing readable, maintainable code."
+ },
+ {
+  "title": "Wings of Fire",
+  "subtitle": "An Autobiography",
+  "author": "A. P. J. Abdul Kalam",
+  "category": "Biography",
+  "year": 1999,
+  "language": "English",
+  "rating": 4.8,
+  "reviews": "110,000+ Reviews",
+  "shortReviews": "110k",
+  "price": 249,
+  "mrp": 350,
+  "badge": "Best Seller",
+  "copies": 5,
+  "isbn": "978-8173711466",
+  "cover": "",
+  "gallery": [],
+  "seller": "BookNest Official",
+  "tags": [
+   "popular",
+   "rare"
+  ],
+  "description": "The inspiring journey of Dr. A. P. J. Abdul Kalam from a humble childhood in Rameswaram to becoming India’s Missile Man and President."
+ },
+ {
+  "title": "A Brief History of Time",
+  "subtitle": "From the Big Bang to Black Holes",
+  "author": "Stephen Hawking",
+  "category": "Science",
+  "year": 1988,
+  "language": "English",
+  "rating": 4.7,
+  "reviews": "82,000+ Reviews",
+  "shortReviews": "82k",
+  "price": 369,
+  "mrp": 525,
+  "badge": "Rare Edition",
+  "copies": 2,
+  "isbn": "978-0553380163",
+  "cover": "",
+  "gallery": [],
+  "seller": "Evergreen Rare Books",
+  "tags": [
+   "rare"
+  ],
+  "description": "Stephen Hawking unpacks the deepest mysteries of space, time, black holes, and the origin of the universe in language anyone can enjoy."
+ }
+]

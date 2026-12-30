@@ -1,0 +1,22 @@
+{
+  "properties": [
+    {
+      "name": "app.jwt-secret",
+      "type": "java.lang.String",
+      "description": "HMAC-SHA256 signing secret for JWT tokens (minimum 32 characters). If empty, a random secret is generated on startup.",
+      "defaultValue": ""
+    },
+    {
+      "name": "app.seed-demo",
+      "type": "java.lang.Boolean",
+      "description": "Seeds demo books and accounts into an empty database on startup.",
+      "defaultValue": true
+    },
+    {
+      "name": "app.zone",
+      "type": "java.lang.String",
+      "description": "Time zone ID used for due date and overdue fine calculations.",
+      "defaultValue": "Asia/Kolkata"
+    }
+  ]
+}

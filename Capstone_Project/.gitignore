@@ -1,0 +1,37 @@
+# Backups (contains local legacy config — never commit)
+backend-backup/
+
+# Maven / Java build outputs
+**/target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# Local H2 database files
+backend/data/
+*.mv.db
+*.trace.db
+
+# Node / Vite frontend
+**/node_modules/
+**/dist/
+**/dist-ssr/
+*.local
+
+# Secrets / environment files
+.env
+.env.*
+!.env.example
+
+# IDE / OS metadata
+.settings/
+.project
+.classpath
+.factorypath
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

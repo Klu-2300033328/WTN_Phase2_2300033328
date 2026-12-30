@@ -1,0 +1,23 @@
+{
+  "folders": [
+    { "name": "frontend-booknest", "path": "frontend/booknest" },
+    { "name": "backend-monolith", "path": "backend" },
+    { "name": "eureka-server", "path": "backend/eureka-server" },
+    { "name": "api-gateway", "path": "backend/api-gateway" },
+    { "name": "auth-service", "path": "backend/auth-service" },
+    { "name": "user-service", "path": "backend/user-service" },
+    { "name": "book-service", "path": "backend/book-service" },
+    { "name": "issue-service", "path": "backend/issue-service" },
+    { "name": "fine-service", "path": "backend/fine-service" },
+    { "name": "reservation-service", "path": "backend/reservation-service" }
+  ],
+  "settings": {
+    "java.import.maven.enabled": true,
+    "java.import.exclusions": [
+      "**/node_modules/**",
+      "**/.metadata/**",
+      "**/archetype-resources/**",
+      "**/META-INF/maven/**"
+    ]
+  }
+}
