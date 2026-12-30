@@ -1,0 +1,53 @@
+{
+  "info": {
+    "name": "Wipro TalentNext - Capstone Student Management",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "gateway", "value": "http://localhost:8080" },
+    { "key": "jwt", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "1. Auth - Login (ADMIN)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"email\": \"admin@campus.edu\",\n  \"password\": \"admin123\"\n}" },
+        "url": "{{gateway}}/api/auth/login"
+      }
+    },
+    {
+      "name": "2. Students - List All",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{jwt}}" }],
+        "url": "{{gateway}}/api/students"
+      }
+    },
+    {
+      "name": "3. Students - Register (Triggers Kafka Event)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{jwt}}" }
+        ],
+        "body": { "mode": "raw", "raw": "{\n  \"studentName\": \"Divya Rao\",\n  \"department\": \"ECE\",\n  \"email\": \"divya@campus.edu\",\n  \"marks\": 94.0\n}" },
+        "url": "{{gateway}}/api/students"
+      }
+    },
+    {
+      "name": "4. Students - Courses Preview (OpenFeign + Resilience4J)",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{jwt}}" }],
+        "url": "{{gateway}}/api/students/courses-preview"
+      }
+    },
+    { "name": "5. Courses - List All", "request": { "method": "GET", "url": "{{gateway}}/api/courses" } },
+    { "name": "6. Marks - List All", "request": { "method": "GET", "url": "{{gateway}}/api/marks" } },
+    { "name": "7. Marks - Kafka Notifications", "request": { "method": "GET", "url": "{{gateway}}/api/marks/notifications" } },
+    { "name": "8. Actuator - Circuit Breakers", "request": { "method": "GET", "url": "http://localhost:8081/actuator/circuitbreakers" } }
+  ]
+}

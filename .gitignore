@@ -1,0 +1,24 @@
+# Build & database outputs
+target/
+data/
+dist/
+node_modules/
+*.mv.db
+*.trace.db
+*.log
+sample-students.txt
+
+# Eclipse / STS / IDE files
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+.vscode/
+
+# Personal / misc files
+*certificate*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db

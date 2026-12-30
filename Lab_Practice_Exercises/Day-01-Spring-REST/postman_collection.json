@@ -1,0 +1,29 @@
+{
+  "info": {
+    "name": "Day 01 - Spring REST Students API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    { "name": "GET All Students", "request": { "method": "GET", "url": "http://localhost:8080/students" } },
+    { "name": "GET Student by ID", "request": { "method": "GET", "url": "http://localhost:8080/students/1" } },
+    {
+      "name": "POST Create Student",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"studentName\": \"Karthik Naidu\",\n  \"department\": \"IT\",\n  \"email\": \"karthik@campus.edu\",\n  \"marks\": 84.5\n}" },
+        "url": "http://localhost:8080/students"
+      }
+    },
+    {
+      "name": "PUT Update Student",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"studentName\": \"Karthik Naidu\",\n  \"department\": \"CSE\",\n  \"email\": \"karthik@campus.edu\",\n  \"marks\": 90.0\n}" },
+        "url": "http://localhost:8080/students/1"
+      }
+    },
+    { "name": "DELETE Student", "request": { "method": "DELETE", "url": "http://localhost:8080/students/1" } }
+  ]
+}
